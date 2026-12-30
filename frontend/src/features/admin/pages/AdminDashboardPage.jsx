@@ -1,6 +1,8 @@
-﻿import { useEffect, useState } from 'react'
+import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { getAdminDashboard } from '../../../services/dashboardService'
+import StatCard from '../../../components/ui/StatCard'
+import ClientAttentionList from '../../../components/ui/ClientAttentionList'
 
 function formatDate(value) {
   if (!value) return null
@@ -8,78 +10,6 @@ function formatDate(value) {
   return new Date(
     `${value}T00:00:00`,
   ).toLocaleDateString('es-AR')
-}
-
-function MetricCard({
-  title,
-  value,
-  description,
-}) {
-  return (
-    <div className="col-md-6 col-xl-3">
-      <div className="card border-0 shadow-sm p-4 h-100">
-        <span className="text-secondary">
-          {title}
-        </span>
-
-        <strong className="display-6 mt-2">
-          {value}
-        </strong>
-
-        {description && (
-          <small className="text-secondary mt-2">
-            {description}
-          </small>
-        )}
-      </div>
-    </div>
-  )
-}
-
-function ClientAttentionList({
-  title,
-  description,
-  items,
-  emptyMessage,
-  renderDetail,
-}) {
-  return (
-    <div className="card border-0 shadow-sm h-100">
-      <div className="p-4 border-bottom">
-        <h2 className="h5 mb-1">
-          {title}
-        </h2>
-
-        <p className="text-secondary mb-0">
-          {description}
-        </p>
-      </div>
-
-      {items.length === 0 ? (
-        <p className="p-4 mb-0 text-secondary">
-          {emptyMessage}
-        </p>
-      ) : (
-        <div className="list-group list-group-flush">
-          {items.map((item) => (
-            <Link
-              key={item.id}
-              to={`/admin/clients/${item.id}`}
-              className="list-group-item list-group-item-action p-3"
-            >
-              <strong className="d-block">
-                {item.name}
-              </strong>
-
-              <small className="text-secondary">
-                {renderDetail(item)}
-              </small>
-            </Link>
-          ))}
-        </div>
-      )}
-    </div>
-  )
 }
 
 function AdminDashboardPage() {
@@ -111,7 +41,31 @@ function AdminDashboardPage() {
   }
 
   useEffect(() => {
-    loadDashboard()
+    let cancelled = false
+
+    getAdminDashboard()
+      .then((data) => {
+        if (!cancelled) {
+          setDashboard(data)
+        }
+      })
+      .catch((requestError) => {
+        if (!cancelled) {
+          setError(
+            requestError.response?.data?.message ||
+              'No se pudo cargar el dashboard',
+          )
+        }
+      })
+      .finally(() => {
+        if (!cancelled) {
+          setLoading(false)
+        }
+      })
+
+    return () => {
+      cancelled = true
+    }
   }, [])
 
   if (loading) {
@@ -158,7 +112,7 @@ function AdminDashboardPage() {
         <div className="d-flex flex-wrap gap-2">
           <button
             type="button"
-            className="btn btn-outline-dark"
+            className="btn btn-outline-dark btn-sm"
             onClick={loadDashboard}
           >
             Actualizar
@@ -166,33 +120,41 @@ function AdminDashboardPage() {
 
           <Link
             to="/admin/clients/new"
-            className="btn btn-dark"
+            className="btn btn-dark btn-sm"
           >
-            Nuevo cliente
+            + Cliente
+          </Link>
+
+          <Link
+            to="/admin/progress/bulk"
+            className="btn btn-outline-dark btn-sm"
+          >
+            Seguimiento
           </Link>
         </div>
       </div>
 
-      <div className="row g-3 mb-4">
-        <MetricCard
+      <div className="row g-3 mb-4 admin-dashboard-metrics">
+        <StatCard
+          className="dashboard-metric"
           title="Clientes activos"
           value={metrics.activeClients}
           description={`${metrics.totalClients} clientes totales`}
         />
 
-        <MetricCard
+        <StatCard
           title="Rutinas activas"
           value={metrics.activeRoutines}
           description="Clientes activos con rutina"
         />
 
-        <MetricCard
+        <StatCard
           title="Sin rutina activa"
           value={metrics.clientsWithoutRoutine}
           description="Clientes que necesitan planificación"
         />
 
-        <MetricCard
+        <StatCard
           title={`Sin medición en ${settings.recentMeasurementDays} días`}
           value={
             metrics.clientsWithoutRecentMeasurement
@@ -200,25 +162,25 @@ function AdminDashboardPage() {
           description="Incluye clientes sin mediciones"
         />
 
-        <MetricCard
+        <StatCard
           title="Seguimientos en proceso"
           value={metrics.progressInProcess}
           description="Requieren revisión o continuidad"
         />
 
-        <MetricCard
+        <StatCard
           title="Respuestas de clientes"
           value={metrics.clientResponses}
           description="Seguimientos con respuesta"
         />
 
-        <MetricCard
+        <StatCard
           title="Clientes inactivos"
           value={metrics.inactiveClients}
           description="Cuentas actualmente desactivadas"
         />
 
-        <MetricCard
+        <StatCard
           title="Total de clientes"
           value={metrics.totalClients}
           description="Todos los perfiles registrados"
@@ -229,7 +191,7 @@ function AdminDashboardPage() {
         Requieren atención
       </h2>
 
-      <div className="row g-4 mb-4">
+      <div className="row g-3 mb-4 admin-dashboard-attention">
         <div className="col-lg-4">
           <ClientAttentionList
             title="Sin rutina activa"
@@ -309,7 +271,7 @@ function AdminDashboardPage() {
         </div>
       </div>
 
-      <div className="row g-4">
+      <div className="row g-3 admin-dashboard-recent">
         <div className="col-lg-7">
           <div className="card border-0 shadow-sm h-100">
             <div className="p-4 border-bottom">
