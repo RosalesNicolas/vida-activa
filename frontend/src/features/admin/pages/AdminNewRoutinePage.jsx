@@ -135,7 +135,9 @@ function AdminNewRoutinePage() {
 
       <form onSubmit={handleSubmit}>
         {error && (
-          <div className="alert alert-danger">{error}</div>
+          <div className="alert alert-danger" role="alert">
+            {error}
+          </div>
         )}
 
         <div className="card border-0 shadow-sm p-4 mb-4">
@@ -263,11 +265,15 @@ function AdminNewRoutinePage() {
 
               <div className="row g-3">
                 <div className="col-md-6">
-                  <label className="form-label">
+                  <label
+                    htmlFor={`exercise-${exercise.tempId}-name`}
+                    className="form-label"
+                  >
                     Ejercicio
                   </label>
 
                   <input
+                    id={`exercise-${exercise.tempId}-name`}
                     name="exerciseName"
                     className="form-control"
                     value={exercise.exerciseName}
@@ -282,11 +288,15 @@ function AdminNewRoutinePage() {
                 </div>
 
                 <div className="col-md-6">
-                  <label className="form-label">
+                  <label
+                    htmlFor={`exercise-${exercise.tempId}-day`}
+                    className="form-label"
+                  >
                     Día opcional
                   </label>
 
                   <select
+                    id={`exercise-${exercise.tempId}-day`}
                     name="dayOfWeek"
                     className="form-select"
                     value={exercise.dayOfWeek}
@@ -309,11 +319,15 @@ function AdminNewRoutinePage() {
                 </div>
 
                 <div className="col-md-4">
-                  <label className="form-label">
+                  <label
+                    htmlFor={`exercise-${exercise.tempId}-series`}
+                    className="form-label"
+                  >
                     Series
                   </label>
 
                   <input
+                    id={`exercise-${exercise.tempId}-series`}
                     name="series"
                     type="number"
                     min="1"
@@ -330,11 +344,15 @@ function AdminNewRoutinePage() {
                 </div>
 
                 <div className="col-md-4">
-                  <label className="form-label">
+                  <label
+                    htmlFor={`exercise-${exercise.tempId}-amount`}
+                    className="form-label"
+                  >
                     Cantidad
                   </label>
 
                   <input
+                    id={`exercise-${exercise.tempId}-amount`}
                     name="amount"
                     type="number"
                     min="1"
@@ -351,11 +369,15 @@ function AdminNewRoutinePage() {
                 </div>
 
                 <div className="col-md-4">
-                  <label className="form-label">
+                  <label
+                    htmlFor={`exercise-${exercise.tempId}-unit`}
+                    className="form-label"
+                  >
                     Unidad
                   </label>
 
                   <select
+                    id={`exercise-${exercise.tempId}-unit`}
                     name="unit"
                     className="form-select"
                     value={exercise.unit}
@@ -376,11 +398,15 @@ function AdminNewRoutinePage() {
                 </div>
 
                 <div className="col-12">
-                  <label className="form-label">
+                  <label
+                    htmlFor={`exercise-${exercise.tempId}-notes`}
+                    className="form-label"
+                  >
                     Indicaciones del ejercicio
                   </label>
 
                   <input
+                    id={`exercise-${exercise.tempId}-notes`}
                     name="notes"
                     className="form-control"
                     value={exercise.notes}

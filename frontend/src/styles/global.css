@@ -61,6 +61,35 @@ body {
   color: var(--color-dark);
 }
 
+/* Accessible keyboard focus: keep the active control obvious without
+   changing the appearance of mouse interactions. */
+:where(a, button, input, select, textarea, summary, [tabindex]:not([tabindex="-1"])):focus-visible {
+  outline: 3px solid rgba(37, 99, 235, 0.65);
+  outline-offset: 3px;
+}
+
+:where(input, select, textarea)[aria-invalid="true"],
+:where(input, select, textarea).is-invalid {
+  border-color: var(--danger);
+}
+
+:where(input, select, textarea)[aria-invalid="true"]:focus-visible,
+:where(input, select, textarea).is-invalid:focus-visible {
+  outline-color: var(--danger);
+  box-shadow: 0 0 0 0.2rem rgba(220, 38, 38, 0.18);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
+
 .hero-section {
   background: linear-gradient(135deg, #111827 0%, #1f2937 100%);
   color: white;

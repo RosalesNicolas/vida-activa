@@ -101,7 +101,11 @@ function AdminSidebar({
         <small>Panel administrador</small>
       </div>
 
-      <nav className="admin-sidebar-nav">
+      <nav
+        id="admin-navigation"
+        className="admin-sidebar-nav"
+        aria-label="Navegación de administración"
+      >
         <NavLink
           to="/admin/dashboard"
           className={getLinkClass}

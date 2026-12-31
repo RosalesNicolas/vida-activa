@@ -15,7 +15,11 @@ function ClientSidebar({
         <small>Mi espacio</small>
       </div>
 
-      <nav className="client-sidebar-nav">
+      <nav
+        id="client-navigation"
+        className="client-sidebar-nav"
+        aria-label="Navegación del cliente"
+      >
 
         <NavLink
           to="/client/dashboard"

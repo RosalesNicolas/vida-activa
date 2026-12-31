@@ -202,7 +202,9 @@ function AdminEditRoutinePage() {
 
       <form onSubmit={handleSubmit}>
         {error && (
-          <div className="alert alert-danger">{error}</div>
+          <div className="alert alert-danger" role="alert">
+            {error}
+          </div>
         )}
 
         <div className="card border-0 shadow-sm p-4 mb-4">
@@ -210,9 +212,10 @@ function AdminEditRoutinePage() {
 
           <div className="row g-3">
             <div className="col-md-6">
-              <label className="form-label">Título</label>
+              <label htmlFor="title" className="form-label">Título</label>
 
               <input
+                id="title"
                 name="title"
                 className="form-control"
                 value={formData.title}
@@ -222,9 +225,10 @@ function AdminEditRoutinePage() {
             </div>
 
             <div className="col-md-6">
-              <label className="form-label">Objetivo</label>
+              <label htmlFor="objective" className="form-label">Objetivo</label>
 
               <input
+                id="objective"
                 name="objective"
                 className="form-control"
                 value={formData.objective}
@@ -233,11 +237,12 @@ function AdminEditRoutinePage() {
             </div>
 
             <div className="col-md-6">
-              <label className="form-label">
+              <label htmlFor="startDate" className="form-label">
                 Fecha de inicio
               </label>
 
               <input
+                id="startDate"
                 name="startDate"
                 type="date"
                 className="form-control"
@@ -247,11 +252,12 @@ function AdminEditRoutinePage() {
             </div>
 
             <div className="col-md-6">
-              <label className="form-label">
+              <label htmlFor="endDate" className="form-label">
                 Fecha de finalización
               </label>
 
               <input
+                id="endDate"
                 name="endDate"
                 type="date"
                 min={formData.startDate}
@@ -262,9 +268,10 @@ function AdminEditRoutinePage() {
             </div>
 
             <div className="col-12">
-              <label className="form-label">Descripción</label>
+              <label htmlFor="description" className="form-label">Descripción</label>
 
               <textarea
+                id="description"
                 name="description"
                 rows="3"
                 className="form-control"
@@ -274,11 +281,12 @@ function AdminEditRoutinePage() {
             </div>
 
             <div className="col-12">
-              <label className="form-label">
+              <label htmlFor="notes" className="form-label">
                 Indicaciones generales
               </label>
 
               <textarea
+                id="notes"
                 name="notes"
                 rows="3"
                 className="form-control"
@@ -315,11 +323,15 @@ function AdminEditRoutinePage() {
 
               <div className="row g-3">
                 <div className="col-md-6">
-                  <label className="form-label">
+                  <label
+                    htmlFor={`exercise-${exercise.tempId}-name`}
+                    className="form-label"
+                  >
                     Ejercicio
                   </label>
 
                   <input
+                    id={`exercise-${exercise.tempId}-name`}
                     name="exerciseName"
                     className="form-control"
                     value={exercise.exerciseName}
@@ -334,11 +346,15 @@ function AdminEditRoutinePage() {
                 </div>
 
                 <div className="col-md-6">
-                  <label className="form-label">
+                  <label
+                    htmlFor={`exercise-${exercise.tempId}-day`}
+                    className="form-label"
+                  >
                     Día opcional
                   </label>
 
                   <select
+                    id={`exercise-${exercise.tempId}-day`}
                     name="dayOfWeek"
                     className="form-select"
                     value={exercise.dayOfWeek}
@@ -361,9 +377,15 @@ function AdminEditRoutinePage() {
                 </div>
 
                 <div className="col-md-4">
-                  <label className="form-label">Series</label>
+                  <label
+                    htmlFor={`exercise-${exercise.tempId}-series`}
+                    className="form-label"
+                  >
+                    Series
+                  </label>
 
                   <input
+                    id={`exercise-${exercise.tempId}-series`}
                     name="series"
                     type="number"
                     min="1"
@@ -380,9 +402,15 @@ function AdminEditRoutinePage() {
                 </div>
 
                 <div className="col-md-4">
-                  <label className="form-label">Cantidad</label>
+                  <label
+                    htmlFor={`exercise-${exercise.tempId}-amount`}
+                    className="form-label"
+                  >
+                    Cantidad
+                  </label>
 
                   <input
+                    id={`exercise-${exercise.tempId}-amount`}
                     name="amount"
                     type="number"
                     min="1"
@@ -399,9 +427,15 @@ function AdminEditRoutinePage() {
                 </div>
 
                 <div className="col-md-4">
-                  <label className="form-label">Unidad</label>
+                  <label
+                    htmlFor={`exercise-${exercise.tempId}-unit`}
+                    className="form-label"
+                  >
+                    Unidad
+                  </label>
 
                   <select
+                    id={`exercise-${exercise.tempId}-unit`}
                     name="unit"
                     className="form-select"
                     value={exercise.unit}
@@ -422,11 +456,15 @@ function AdminEditRoutinePage() {
                 </div>
 
                 <div className="col-12">
-                  <label className="form-label">
+                  <label
+                    htmlFor={`exercise-${exercise.tempId}-notes`}
+                    className="form-label"
+                  >
                     Indicaciones
                   </label>
 
                   <input
+                    id={`exercise-${exercise.tempId}-notes`}
                     name="notes"
                     className="form-control"
                     value={exercise.notes}

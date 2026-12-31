@@ -49,6 +49,7 @@ return (
               className="btn btn-outline-dark btn-sm admin-menu-button"
               onClick={toggleMenu}
               aria-expanded={menuOpen}
+              aria-controls="admin-navigation"
               aria-label="Abrir menú de administración"
             >
               Menú

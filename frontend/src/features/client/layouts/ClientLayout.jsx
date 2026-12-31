@@ -50,6 +50,13 @@ function ClientLayout() {
               type="button"
               className="btn btn-dark client-menu-button"
               onClick={toggleMenu}
+              aria-expanded={menuOpen}
+              aria-controls="client-navigation"
+              aria-label={
+                menuOpen
+                  ? "Cerrar menú de cliente"
+                  : "Abrir menú de cliente"
+              }
             >
               ☰
             </button>
