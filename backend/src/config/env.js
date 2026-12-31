@@ -2,16 +2,28 @@
 
 dotenv.config({ quiet: true })
 
+const nodeEnv = process.env.NODE_ENV || 'development'
+const configuredJwtSecret = process.env.JWT_SECRET
+
+if (
+  nodeEnv === 'production' &&
+  (!configuredJwtSecret || configuredJwtSecret.length < 32)
+) {
+  throw new Error(
+    'JWT_SECRET must be configured with at least 32 characters in production',
+  )
+}
+
 export const env = {
   port: process.env.PORT || 3000,
   dbStorage:
     process.env.DB_STORAGE ||
     './src/database/fitcoach.sqlite',
-  jwtSecret: process.env.JWT_SECRET || 'dev_secret',
+  jwtSecret: configuredJwtSecret || 'dev_secret',
   frontendUrl:
     process.env.FRONTEND_URL ||
     'http://localhost:5173',
-  nodeEnv: process.env.NODE_ENV || 'development',
+  nodeEnv,
 
   emailHost: process.env.EMAIL_HOST || '',
   emailPort: Number(process.env.EMAIL_PORT || 587),

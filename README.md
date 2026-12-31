@@ -338,6 +338,7 @@ EMAIL_FROM=correo@ejemplo.com
 ```
 
 El archivo `.env` contiene información privada y no debe subirse al repositorio.
+En producción, `JWT_SECRET` es obligatorio y debe tener al menos 32 caracteres.
 
 ## Variables disponibles
 
