@@ -1,6 +1,6 @@
-﻿# Contenido base de la landing page
+# Contenido base de la landing page
 
-Este documento reÃºne el contenido inicial que se usarÃ¡ para construir la pÃ¡gina pÃºblica del emprendimiento.
+Este documento reúne el contenido inicial que se usará para construir la página pública del emprendimiento.
 
 ---
 
@@ -12,33 +12,33 @@ Estado: provisorio.
 
 ---
 
-## Preparador fÃ­sico
+## Preparador físico
 
 Felipe Ferrer
 
 ---
 
-## Idea principal de la pÃ¡gina
+## Idea principal de la página
 
-La pÃ¡gina tiene como objetivo presentar los servicios de Felipe Ferrer como preparador fÃ­sico, mostrar su propuesta de trabajo y facilitar que potenciales clientes puedan contactarlo por WhatsApp o Instagram.
+La página tiene como objetivo presentar los servicios de Felipe Ferrer como preparador físico, mostrar su propuesta de trabajo y facilitar que potenciales clientes puedan contactarlo por WhatsApp o Instagram.
 
 ---
 
 ## Frase principal provisoria
 
-Entrenamiento personalizado para construir tu mejor versiÃ³n.
+Entrenamiento personalizado para construir tu mejor versión.
 
 ---
 
-## SubtÃ­tulo provisorio
+## Subtítulo provisorio
 
-AcompaÃ±amiento presencial y online para mejorar tu rendimiento, tu condiciÃ³n fÃ­sica y tu bienestar general.
+Acompañamiento presencial y online para mejorar tu rendimiento, tu condición física y tu bienestar general.
 
 ---
 
-## Llamados a la acciÃ³n
+## Llamados a la acción
 
-Los botones principales de la pÃ¡gina serÃ¡n:
+Los botones principales de la página serán:
 
 - Consultar por WhatsApp.
 - Ver servicios.
@@ -51,9 +51,9 @@ Los botones principales de la pÃ¡gina serÃ¡n:
 
 Felipe Ferrer ofrece entrenamiento presencial y seguimiento online.
 
-La modalidad presencial estÃ¡ orientada a personas que buscan acompaÃ±amiento directo durante sus entrenamientos.
+La modalidad presencial está orientada a personas que buscan acompañamiento directo durante sus entrenamientos.
 
-La modalidad online estÃ¡ pensada para quienes necesitan una planificaciÃ³n personalizada, seguimiento a distancia y ajustes segÃºn su evoluciÃ³n.
+La modalidad online está pensada para quienes necesitan una planificación personalizada, seguimiento a distancia y ajustes según su evolución.
 
 ---
 
@@ -61,44 +61,44 @@ La modalidad online estÃ¡ pensada para quienes necesitan una planificaciÃ³n 
 
 ### Plan de entrenamiento personalizado
 
-Servicio orientado a personas que buscan una planificaciÃ³n adaptada a sus objetivos, nivel actual, experiencia previa y disponibilidad semanal.
+Servicio orientado a personas que buscan una planificación adaptada a sus objetivos, nivel actual, experiencia previa y disponibilidad semanal.
 
 Puede estar pensado para objetivos como:
 
-- Mejorar la condiciÃ³n fÃ­sica.
+- Mejorar la condición física.
 - Ganar fuerza.
 - Bajar grasa corporal.
 - Ganar masa muscular.
-- Retomar la actividad fÃ­sica.
-- Entrenar con mayor organizaciÃ³n.
+- Retomar la actividad física.
+- Entrenar con mayor organización.
 
 ---
 
 ### Seguimiento online
 
-AcompaÃ±amiento a distancia para revisar avances, ajustar entrenamientos y mantener continuidad en el proceso.
+Acompañamiento a distancia para revisar avances, ajustar entrenamientos y mantener continuidad en el proceso.
 
 Este servicio puede incluir:
 
-- PlanificaciÃ³n de rutinas.
-- RevisiÃ³n periÃ³dica de avances.
-- Ajustes segÃºn evoluciÃ³n.
-- ComunicaciÃ³n con el preparador.
+- Planificación de rutinas.
+- Revisión periódica de avances.
+- Ajustes según evolución.
+- Comunicación con el preparador.
 - Registro de objetivos y progreso.
 
 ---
 
 ### Entrenamiento funcional
 
-Propuesta de entrenamiento enfocada en mejorar fuerza, movilidad, resistencia y condiciÃ³n fÃ­sica general.
+Propuesta de entrenamiento enfocada en mejorar fuerza, movilidad, resistencia y condición física general.
 
-EstÃ¡ orientado a personas que buscan entrenamientos dinÃ¡micos, completos y adaptados a sus posibilidades.
+Está orientado a personas que buscan entrenamientos dinámicos, completos y adaptados a sus posibilidades.
 
 ---
 
-### PreparaciÃ³n fÃ­sica para deportistas
+### Preparación física para deportistas
 
-Servicio orientado a personas que practican deportes y buscan mejorar su rendimiento fÃ­sico.
+Servicio orientado a personas que practican deportes y buscan mejorar su rendimiento físico.
 
 Puede incluir trabajos de:
 
@@ -106,21 +106,21 @@ Puede incluir trabajos de:
 - Potencia.
 - Resistencia.
 - Movilidad.
-- PrevenciÃ³n de lesiones.
+- Prevención de lesiones.
 - Acondicionamiento general.
 
 ---
 
 ## Planes y precios
 
-Por el momento no se mostrarÃ¡n precios directamente en la pÃ¡gina.
+Por el momento no se mostrarán precios directamente en la página.
 
-La secciÃ³n de planes podrÃ¡ mostrar opciones generales y botones de consulta.
+La sección de planes podrá mostrar opciones generales y botones de consulta.
 
-Ejemplos de llamados a la acciÃ³n:
+Ejemplos de llamados a la acción:
 
 - Consultar plan.
-- Solicitar informaciÃ³n.
+- Solicitar información.
 - Quiero empezar.
 - Hablar por WhatsApp.
 
@@ -128,29 +128,29 @@ Ejemplos de llamados a la acciÃ³n:
 
 ## Testimonios
 
-La pÃ¡gina tendrÃ¡ una secciÃ³n de testimonios.
+La página tendrá una sección de testimonios.
 
-Por ahora se utilizarÃ¡n testimonios provisorios o textos modelo hasta contar con testimonios reales aprobados por Felipe.
+Por ahora se utilizarán testimonios provisorios o textos modelo hasta contar con testimonios reales aprobados por Felipe.
 
 ---
 
 ## Preguntas frecuentes provisorias
 
-### Â¿Puedo entrenar si nunca hice actividad fÃ­sica?
+### ¿Puedo entrenar si nunca hice actividad física?
 
-SÃ­. La planificaciÃ³n se adapta al nivel inicial de cada persona.
+Sí. La planificación se adapta al nivel inicial de cada persona.
 
-### Â¿El seguimiento puede ser online?
+### ¿El seguimiento puede ser online?
 
-SÃ­. La propuesta contempla modalidad online y presencial.
+Sí. La propuesta contempla modalidad online y presencial.
 
-### Â¿Los planes son iguales para todos?
+### ¿Los planes son iguales para todos?
 
-No. La idea es trabajar con una planificaciÃ³n personalizada segÃºn objetivos, nivel y disponibilidad.
+No. La idea es trabajar con una planificación personalizada según objetivos, nivel y disponibilidad.
 
-### Â¿CÃ³mo consulto por un plan?
+### ¿Cómo consulto por un plan?
 
-La pÃ¡gina tendrÃ¡ botones directos para contactar por WhatsApp o Instagram.
+La página tendrá botones directos para contactar por WhatsApp o Instagram.
 
 ---
 
@@ -163,7 +163,7 @@ Canales principales:
 
 Datos pendientes:
 
-- NÃºmero de WhatsApp.
+- Número de WhatsApp.
 - Usuario de Instagram.
 - Email, si se decide usar.
 
@@ -177,10 +177,10 @@ Estilo provisorio:
 - Deportivo.
 - Moderno.
 
-La pÃ¡gina debe transmitir:
+La página debe transmitir:
 
 - Profesionalismo.
 - Confianza.
-- EnergÃ­a.
-- AcompaÃ±amiento.
+- Energía.
+- Acompañamiento.
 - Progreso.

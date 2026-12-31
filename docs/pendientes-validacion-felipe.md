@@ -1,23 +1,23 @@
-﻿# Pendientes de validaciÃ³n con Felipe
+# Pendientes de validación con Felipe
 
-Este documento reÃºne las decisiones y datos que deberÃ¡n ser confirmados por Felipe Ferrer antes de publicar una versiÃ³n final.
+Este documento reúne las decisiones y datos que deberán ser confirmados por Felipe Ferrer antes de publicar una versión final.
 
 ---
 
 ## Identidad del emprendimiento
 
 - Confirmar nombre definitivo.
-- Confirmar si tendrÃ¡ logo.
+- Confirmar si tendrá logo.
 - Confirmar colores principales.
 - Confirmar frase o eslogan principal.
 
 ---
 
-## InformaciÃ³n profesional
+## Información profesional
 
-- Confirmar descripciÃ³n profesional de Felipe.
+- Confirmar descripción profesional de Felipe.
 - Confirmar experiencia.
-- Confirmar formaciÃ³n o certificaciones.
+- Confirmar formación o certificaciones.
 - Confirmar especialidad principal.
 - Confirmar zona de trabajo presencial.
 
@@ -27,25 +27,25 @@ Este documento reÃºne las decisiones y datos que deberÃ¡n ser confirmados po
 
 - Confirmar servicios definitivos.
 - Confirmar nombres de los servicios.
-- Confirmar descripciÃ³n de cada servicio.
-- Confirmar si todos los servicios estarÃ¡n disponibles desde el inicio.
+- Confirmar descripción de cada servicio.
+- Confirmar si todos los servicios estarán disponibles desde el inicio.
 
 ---
 
 ## Precios y planes
 
-- Confirmar si se mostrarÃ¡n precios.
-- Confirmar si se mostrarÃ¡n planes sin precio.
-- Confirmar si todo se manejarÃ¡ por consulta directa.
+- Confirmar si se mostrarán precios.
+- Confirmar si se mostrarán planes sin precio.
+- Confirmar si todo se manejará por consulta directa.
 
 ---
 
 ## Contacto
 
-- Confirmar nÃºmero de WhatsApp.
+- Confirmar número de WhatsApp.
 - Confirmar usuario de Instagram.
 - Confirmar email, si corresponde.
-- Confirmar si se usarÃ¡ formulario de contacto.
+- Confirmar si se usará formulario de contacto.
 
 ---
 
@@ -53,17 +53,17 @@ Este documento reÃºne las decisiones y datos que deberÃ¡n ser confirmados po
 
 - Conseguir fotos de Felipe.
 - Conseguir fotos entrenando.
-- Definir si se usarÃ¡n fotos de clientes.
-- Confirmar permisos para testimonios o imÃ¡genes.
-- Confirmar si se usarÃ¡ logo.
+- Definir si se usarán fotos de clientes.
+- Confirmar permisos para testimonios o imágenes.
+- Confirmar si se usará logo.
 
 ---
 
 ## App privada
 
-- Confirmar quÃ© datos quiere seguir de cada cliente.
+- Confirmar qué datos quiere seguir de cada cliente.
 - Confirmar si quiere cargar rutinas.
-- Confirmar si el cliente podrÃ¡ ver grÃ¡ficos.
-- Confirmar si el cliente podrÃ¡ cargar sus propios avances.
-- Confirmar si se usarÃ¡n fotos de progreso.
-- Confirmar si habrÃ¡ alertas o recordatorios.
+- Confirmar si el cliente podrá ver gráficos.
+- Confirmar si el cliente podrá cargar sus propios avances.
+- Confirmar si se usarán fotos de progreso.
+- Confirmar si habrá alertas o recordatorios.

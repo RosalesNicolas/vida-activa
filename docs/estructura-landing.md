@@ -1,17 +1,17 @@
-﻿# Estructura de la landing page
+# Estructura de la landing page
 
-Este documento define las secciones principales de la pÃ¡gina pÃºblica del emprendimiento.
+Este documento define las secciones principales de la página pública del emprendimiento.
 
-La landing page serÃ¡ la primera etapa del proyecto. Su objetivo es presentar a Felipe Ferrer como preparador fÃ­sico, mostrar sus servicios y facilitar el contacto con potenciales clientes.
+La landing page será la primera etapa del proyecto. Su objetivo es presentar a Felipe Ferrer como preparador físico, mostrar sus servicios y facilitar el contacto con potenciales clientes.
 
 ---
 
 ## Objetivo de la landing
 
-Crear una pÃ¡gina clara, profesional y responsive que permita:
+Crear una página clara, profesional y responsive que permita:
 
 - Presentar el emprendimiento.
-- Explicar quÃ© servicios ofrece Felipe Ferrer.
+- Explicar qué servicios ofrece Felipe Ferrer.
 - Transmitir confianza y profesionalismo.
 - Mostrar la modalidad de trabajo presencial y online.
 - Generar contacto por WhatsApp o Instagram.
@@ -20,12 +20,12 @@ Crear una pÃ¡gina clara, profesional y responsive que permita:
 
 ## Estructura general
 
-La landing page tendrÃ¡ las siguientes secciones:
+La landing page tendrá las siguientes secciones:
 
 1. Navbar
 2. Hero principal
 3. Servicios
-4. MÃ©todo de trabajo
+4. Método de trabajo
 5. Modalidades / planes
 6. Testimonios
 7. Preguntas frecuentes
@@ -38,13 +38,13 @@ La landing page tendrÃ¡ las siguientes secciones:
 
 ## Objetivo
 
-Permitir que el usuario navegue rÃ¡pidamente por las secciones principales de la pÃ¡gina.
+Permitir que el usuario navegue rápidamente por las secciones principales de la página.
 
 ## Elementos
 
 - Nombre del emprendimiento.
 - Enlaces a secciones principales.
-- BotÃ³n destacado de contacto.
+- Botón destacado de contacto.
 
 ## Contenido provisorio
 
@@ -56,19 +56,19 @@ Enlaces:
 
 - Inicio
 - Servicios
-- MÃ©todo
+- Método
 - Testimonios
 - Contacto
 
-BotÃ³n principal:
+Botón principal:
 
 - Consultar
 
 ## Comportamiento esperado
 
-En escritorio, el menÃº se verÃ¡ horizontal.
+En escritorio, el menú se verá horizontal.
 
-En celular, el menÃº deberÃ¡ adaptarse a una versiÃ³n responsive, posiblemente con botÃ³n hamburguesa.
+En celular, el menú deberá adaptarse a una versión responsive, posiblemente con botón hamburguesa.
 
 ---
 
@@ -76,24 +76,24 @@ En celular, el menÃº deberÃ¡ adaptarse a una versiÃ³n responsive, posiblem
 
 ## Objetivo
 
-Captar la atenciÃ³n del usuario apenas entra a la pÃ¡gina.
+Captar la atención del usuario apenas entra a la página.
 
-Debe responder rÃ¡pidamente:
+Debe responder rápidamente:
 
-- QuiÃ©n es Felipe.
-- QuÃ© ofrece.
-- Para quiÃ©n es la propuesta.
-- QuÃ© acciÃ³n puede tomar el visitante.
+- Quién es Felipe.
+- Qué ofrece.
+- Para quién es la propuesta.
+- Qué acción puede tomar el visitante.
 
 ## Contenido provisorio
 
-TÃ­tulo principal:
+Título principal:
 
-Entrenamiento personalizado para construir tu mejor versiÃ³n.
+Entrenamiento personalizado para construir tu mejor versión.
 
-SubtÃ­tulo:
+Subtítulo:
 
-AcompaÃ±amiento presencial y online para mejorar tu rendimiento, tu condiciÃ³n fÃ­sica y tu bienestar general.
+Acompañamiento presencial y online para mejorar tu rendimiento, tu condición física y tu bienestar general.
 
 Botones:
 
@@ -110,7 +110,7 @@ Imagen sugerida:
 
 La primera pantalla debe verse seria, moderna y deportiva.
 
-Debe tener buen contraste, poco texto y un llamado a la acciÃ³n claro.
+Debe tener buen contraste, poco texto y un llamado a la acción claro.
 
 ---
 
@@ -118,25 +118,25 @@ Debe tener buen contraste, poco texto y un llamado a la acciÃ³n claro.
 
 ## Objetivo
 
-Mostrar de forma clara quÃ© puede contratar el cliente.
+Mostrar de forma clara qué puede contratar el cliente.
 
 ## Servicios iniciales
 
 ### Plan de entrenamiento personalizado
 
-PlanificaciÃ³n adaptada a los objetivos, nivel actual, experiencia previa y disponibilidad semanal de cada persona.
+Planificación adaptada a los objetivos, nivel actual, experiencia previa y disponibilidad semanal de cada persona.
 
 ### Seguimiento online
 
-AcompaÃ±amiento a distancia para revisar avances, ajustar rutinas y sostener la continuidad del proceso.
+Acompañamiento a distancia para revisar avances, ajustar rutinas y sostener la continuidad del proceso.
 
 ### Entrenamiento funcional
 
-Entrenamientos orientados a mejorar fuerza, movilidad, resistencia y condiciÃ³n fÃ­sica general.
+Entrenamientos orientados a mejorar fuerza, movilidad, resistencia y condición física general.
 
-### PreparaciÃ³n fÃ­sica para deportistas
+### Preparación física para deportistas
 
-Trabajo fÃ­sico enfocado en mejorar el rendimiento deportivo, la fuerza, la potencia, la resistencia y la prevenciÃ³n de lesiones.
+Trabajo físico enfocado en mejorar el rendimiento deportivo, la fuerza, la potencia, la resistencia y la prevención de lesiones.
 
 ## Idea visual
 
@@ -144,18 +144,18 @@ Mostrar los servicios como tarjetas.
 
 Cada tarjeta puede tener:
 
-- TÃ­tulo.
-- DescripciÃ³n breve.
-- Ãcono o imagen.
-- BotÃ³n de consulta.
+- Título.
+- Descripción breve.
+- Ícono o imagen.
+- Botón de consulta.
 
 ---
 
-# 4. MÃ©todo de trabajo
+# 4. Método de trabajo
 
 ## Objetivo
 
-Explicar cÃ³mo serÃ­a el proceso desde que una persona consulta hasta que empieza su seguimiento.
+Explicar cómo sería el proceso desde que una persona consulta hasta que empieza su seguimiento.
 
 ## Pasos provisorios
 
@@ -163,21 +163,21 @@ Explicar cÃ³mo serÃ­a el proceso desde que una persona consulta hasta que em
 
 La persona se comunica por WhatsApp o Instagram para contar su objetivo.
 
-### 2. EvaluaciÃ³n del objetivo
+### 2. Evaluación del objetivo
 
 Se analiza el punto de partida, experiencia previa, disponibilidad y necesidades.
 
-### 3. PlanificaciÃ³n personalizada
+### 3. Planificación personalizada
 
 Se arma una propuesta de entrenamiento adaptada a la persona.
 
 ### 4. Seguimiento y ajustes
 
-Se revisa la evoluciÃ³n y se realizan cambios segÃºn el progreso.
+Se revisa la evolución y se realizan cambios según el progreso.
 
 ## Idea visual
 
-Esta secciÃ³n puede mostrarse como una lÃ­nea de pasos o como cuatro tarjetas numeradas.
+Esta sección puede mostrarse como una línea de pasos o como cuatro tarjetas numeradas.
 
 ---
 
@@ -191,24 +191,24 @@ Explicar las formas de trabajo sin mostrar precios directamente.
 
 ### Entrenamiento presencial
 
-Para personas que buscan acompaÃ±amiento directo durante sus entrenamientos.
+Para personas que buscan acompañamiento directo durante sus entrenamientos.
 
 ### Seguimiento online
 
-Para quienes necesitan una planificaciÃ³n personalizada y acompaÃ±amiento a distancia.
+Para quienes necesitan una planificación personalizada y acompañamiento a distancia.
 
-### PreparaciÃ³n fÃ­sica deportiva
+### Preparación física deportiva
 
-Para deportistas que buscan mejorar su rendimiento fÃ­sico.
+Para deportistas que buscan mejorar su rendimiento físico.
 
-## DecisiÃ³n actual
+## Decisión actual
 
-No se mostrarÃ¡n precios directamente.
+No se mostrarán precios directamente.
 
-Se usarÃ¡n botones como:
+Se usarán botones como:
 
 - Consultar plan
-- Solicitar informaciÃ³n
+- Solicitar información
 - Quiero empezar
 
 ---
@@ -221,21 +221,21 @@ Generar confianza mostrando experiencias de personas que entrenaron con Felipe.
 
 ## Estado actual
 
-Los testimonios reales estÃ¡n pendientes de validaciÃ³n con Felipe.
+Los testimonios reales están pendientes de validación con Felipe.
 
 ## Testimonios provisorios
 
 ### Testimonio 1
 
-â€œMe ayudÃ³ a ordenar mis entrenamientos y a sostener la constancia semana a semana.â€
+“Me ayudó a ordenar mis entrenamientos y a sostener la constancia semana a semana.”
 
 ### Testimonio 2
 
-â€œSentÃ­ una mejora real en mi fuerza, mi energÃ­a y mi forma de entrenar.â€
+“Sentí una mejora real en mi fuerza, mi energía y mi forma de entrenar.”
 
 ### Testimonio 3
 
-â€œEl seguimiento hizo que pudiera avanzar sin sentir que estaba entrenando solo.â€
+“El seguimiento hizo que pudiera avanzar sin sentir que estaba entrenando solo.”
 
 ## Idea visual
 
@@ -253,25 +253,25 @@ Cada tarjeta puede tener:
 
 ## Objetivo
 
-Resolver dudas rÃ¡pidas antes de que el usuario consulte.
+Resolver dudas rápidas antes de que el usuario consulte.
 
 ## Preguntas iniciales
 
-### Â¿Puedo empezar si nunca entrenÃ©?
+### ¿Puedo empezar si nunca entrené?
 
-SÃ­. La planificaciÃ³n se adapta al nivel inicial de cada persona.
+Sí. La planificación se adapta al nivel inicial de cada persona.
 
-### Â¿El seguimiento puede ser online?
+### ¿El seguimiento puede ser online?
 
-SÃ­. La propuesta contempla modalidad online y presencial.
+Sí. La propuesta contempla modalidad online y presencial.
 
-### Â¿Los planes son iguales para todos?
+### ¿Los planes son iguales para todos?
 
-No. La idea es trabajar con una planificaciÃ³n personalizada segÃºn objetivos, nivel y disponibilidad.
+No. La idea es trabajar con una planificación personalizada según objetivos, nivel y disponibilidad.
 
-### Â¿CÃ³mo consulto por un plan?
+### ¿Cómo consulto por un plan?
 
-La pÃ¡gina tendrÃ¡ botones directos para contactar por WhatsApp o Instagram.
+La página tendrá botones directos para contactar por WhatsApp o Instagram.
 
 ---
 
@@ -288,13 +288,13 @@ Facilitar que el visitante se comunique con Felipe.
 
 ## Contenido provisorio
 
-TÃ­tulo:
+Título:
 
-EmpezÃ¡ tu proceso de entrenamiento.
+Empezá tu proceso de entrenamiento.
 
 Texto:
 
-ConsultÃ¡ por el plan que mejor se adapte a tu objetivo y recibÃ­ una orientaciÃ³n inicial.
+Consultá por el plan que mejor se adapte a tu objetivo y recibí una orientación inicial.
 
 Botones:
 
@@ -303,7 +303,7 @@ Botones:
 
 ## Datos pendientes
 
-- NÃºmero real de WhatsApp.
+- Número real de WhatsApp.
 - Usuario real de Instagram.
 - Email, si se decide agregar.
 
@@ -313,13 +313,13 @@ Botones:
 
 ## Objetivo
 
-Cerrar la pÃ¡gina con informaciÃ³n bÃ¡sica y accesos rÃ¡pidos.
+Cerrar la página con información básica y accesos rápidos.
 
 ## Elementos
 
 - Nombre del emprendimiento.
 - Nombre del preparador.
-- Links rÃ¡pidos.
+- Links rápidos.
 - Redes sociales.
 - Texto legal simple.
 
@@ -329,4 +329,4 @@ Vida Activa
 
 Entrenamiento personalizado presencial y online.
 
-Â© 2026 - Felipe Ferrer. Todos los derechos reservados.
+© 2026 - Felipe Ferrer. Todos los derechos reservados.
