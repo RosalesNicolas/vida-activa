@@ -97,7 +97,7 @@ function AdminDashboardPage() {
 
   return (
     <>
-      <div className="d-flex flex-wrap justify-content-between align-items-start gap-3 mb-4">
+      <div className="admin-dashboard-header d-flex flex-wrap justify-content-between align-items-start gap-3 mb-4">
         <div>
           <h1 className="h3 fw-bold">
             Dashboard

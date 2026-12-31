@@ -21,11 +21,13 @@ function ClientAttentionList({
       ) : (
         <div className="list-group list-group-flush">
 
-          {items.map((item) => (
+          {items.map((item) => {
+            const clientId = item.clientId ?? item.id
 
+            return (
             <Link
-              key={item.clientId}
-              to={`/admin/clients/${item.clientId}`}
+              key={clientId}
+              to={`/admin/clients/${clientId}`}
               className="list-group-item list-group-item-action p-3"
             >
               <strong className="d-block">
@@ -37,8 +39,8 @@ function ClientAttentionList({
               </small>
 
             </Link>
-
-          ))}
+            )
+          })}
 
         </div>
       )}
