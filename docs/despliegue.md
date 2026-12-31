@@ -126,5 +126,6 @@ escalar horizontalmente ni para disponer de alta disponibilidad.
 
 Antes de tener múltiples instancias o una carga mayor, la tarea `KAN-16` debe
 definir la migración a PostgreSQL, incluyendo backups, migraciones de Sequelize
-y protección de datos sensibles. La tarea `KAN-17` deberá automatizar las
-validaciones antes de permitir el despliegue.
+y protección de datos sensibles. Ese plan está documentado en
+[`docs/migracion-postgresql.md`](./migracion-postgresql.md). La tarea `KAN-17`
+automatiza las validaciones del repositorio antes de permitir el despliegue.
