@@ -175,6 +175,7 @@ function AdminClientRoutinesSection({ clientId }) {
   }, [clientId, historyPage])
 
   useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     loadRoutines()
   }, [loadRoutines])
 

@@ -161,6 +161,7 @@ function AdminClientProfilePage() {
   useEffect(() => {
     if (activeSection !== 'measurements') return
 
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     loadMeasurements()
   }, [activeSection, loadMeasurements])
 

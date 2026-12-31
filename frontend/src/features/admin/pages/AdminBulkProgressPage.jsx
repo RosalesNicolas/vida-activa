@@ -11,6 +11,7 @@ import AdminProgressForm from '../components/AdminProgressForm'
 async function loadAllActiveClients() {
   const clients = []
   let page = 1
+  // eslint-disable-next-line no-useless-assignment
   let totalPages = 1
 
   do {

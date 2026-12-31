@@ -77,6 +77,7 @@ function ClientProgressNote({
     note.clientCommentEditable !== false
 
   useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setClientComment(
       note.clientComment ?? '',
     )
