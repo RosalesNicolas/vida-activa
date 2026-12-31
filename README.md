@@ -429,11 +429,10 @@ npm run lint
 npm run build
 ```
 
-El backend puede verificarse sintácticamente desde la raíz con PowerShell:
+El backend puede verificarse sintácticamente desde `backend/` con:
 
-```powershell
-$files = rg --files backend/src -g '*.js'
-foreach ($file in $files) { node --check $file }
+```bash
+npm run check:syntax
 ```
 
 El build puede mostrar una advertencia de Vite por el tamaño del bundle
