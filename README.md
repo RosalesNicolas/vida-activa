@@ -2,6 +2,10 @@
 
 Aplicación web full stack para la gestión de clientes, rutinas de entrenamiento, mediciones físicas, seguimientos y notificaciones de un entrenador personal.
 
+> **Nomenclatura:** `FitCoach` es el nombre técnico e histórico del repositorio.
+> `Vida Activa` es el nombre real del emprendimiento y el nombre comercial del
+> producto terminado.
+
 El proyecto incluye:
 
 - una landing page pública;
@@ -256,9 +260,15 @@ frontend/
 
 Para ejecutar el proyecto se necesita:
 
-- Node.js;
+- Node.js `20.19.0` o superior;
 - npm;
 - Git.
+
+La versión recomendada está indicada en `.nvmrc`. Con NVM se puede activar con:
+
+```bash
+nvm use
+```
 
 Comprobar las instalaciones:
 
@@ -300,6 +310,8 @@ Crear el siguiente archivo:
 ```text
 backend/.env
 ```
+
+También podés copiar `backend/.env.example` como punto de partida.
 
 Ejemplo:
 
@@ -407,6 +419,35 @@ El frontend queda disponible en:
 ```text
 http://localhost:5173
 ```
+
+## Validar el proyecto
+
+Desde `frontend/` ejecutar:
+
+```bash
+npm run lint
+npm run build
+```
+
+El backend puede verificarse sintácticamente desde la raíz con PowerShell:
+
+```powershell
+$files = rg --files backend/src -g '*.js'
+foreach ($file in $files) { node --check $file }
+```
+
+El build puede mostrar una advertencia de Vite por el tamaño del bundle
+principal. Mientras el comando termine con código cero, esa advertencia no
+impide la compilación.
+
+## Flujo de trabajo recomendado
+
+1. Tomar una tarea del backlog de Jira.
+2. Trabajar en una rama descriptiva.
+3. Ejecutar lint, build y las validaciones correspondientes.
+4. Crear un commit relacionado con la tarea.
+5. Subir los cambios a GitHub.
+6. Actualizar el estado de la tarea en Jira.
 
 ## Scripts disponibles
 
