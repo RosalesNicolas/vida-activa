@@ -283,7 +283,7 @@ git --version
 Clonar el repositorio:
 
 ```bash
-git clone https://github.com/TU_USUARIO/vida-activa.git
+git clone https://github.com/RosalesNicolas/vida-activa.git
 cd vida-activa
 ```
 
@@ -303,17 +303,26 @@ cd frontend
 npm install
 ```
 
-## Variables de entorno
+## Configuración local
 
-Crear el siguiente archivo:
+El backend y el frontend usan archivos de entorno separados. Los archivos
+`.env.example` no contienen secretos y sirven como plantilla.
+
+### Backend
+
+Copiar la plantilla y editar los valores locales:
 
 ```text
-backend/.env
+cp backend/.env.example backend/.env
 ```
 
-También podés copiar `backend/.env.example` como punto de partida.
+En Windows PowerShell:
 
-Ejemplo:
+```powershell
+Copy-Item backend/.env.example backend/.env
+```
+
+Variables principales:
 
 ```env
 PORT=3000
@@ -340,6 +349,23 @@ EMAIL_FROM=correo@ejemplo.com
 El archivo `.env` contiene información privada y no debe subirse al repositorio.
 En producción, `JWT_SECRET` es obligatorio y debe tener al menos 32 caracteres.
 
+### Frontend
+
+Copiar la plantilla del frontend:
+
+```text
+cp frontend/.env.example frontend/.env.local
+```
+
+En Windows PowerShell:
+
+```powershell
+Copy-Item frontend/.env.example frontend/.env.local
+```
+
+La variable `VITE_API_URL` debe apuntar a la URL base del backend. Para el
+entorno local, el valor recomendado es `http://localhost:3000`.
+
 ## Variables disponibles
 
 | Variable | Descripción |
@@ -358,6 +384,7 @@ En producción, `JWT_SECRET` es obligatorio y debe tener al menos 32 caracteres.
 | EMAIL_USER | Usuario del servicio de correo |
 | EMAIL_PASSWORD | Contraseña o clave de aplicación |
 | EMAIL_FROM | Dirección utilizada como remitente |
+| VITE_API_URL | URL base de la API usada por el frontend |
 
 ## Crear el administrador inicial
 
