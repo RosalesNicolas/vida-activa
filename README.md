@@ -455,6 +455,10 @@ http://localhost:5173
 
 ## Validar el proyecto
 
+Cada push a `main` y cada pull request hacia `main` ejecuta automáticamente el
+workflow de GitHub Actions definido en `.github/workflows/ci.yml`. El workflow
+valida backend y frontend en trabajos separados.
+
 Desde `frontend/` ejecutar:
 
 ```bash
