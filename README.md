@@ -405,6 +405,11 @@ No se incluyen credenciales reales en el repositorio.
 
 ## Ejecutar el proyecto
 
+La estrategia de publicación está documentada en
+[`docs/despliegue.md`](docs/despliegue.md). La primera versión utiliza Vercel
+para el frontend y un servicio Node.js con disco persistente para el backend,
+porque actualmente la aplicación usa SQLite.
+
 ### Backend
 
 Desde la carpeta `backend`:
